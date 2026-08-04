@@ -133,7 +133,3 @@ Assets/UnityBehaviourTree/
 └─ UIBuilder/         # 编辑器 UXML/USS 界面文件
 ```
 
-## 说明
-
-- 本项目未配置 asmdef，所有代码编译进默认程序集 `Assembly-CSharp`；编辑器相关代码未加 `#if UNITY_EDITOR` 保护，因此目前**只能在编辑器环境编译运行**。
-- 详细架构与开发注意事项见 [CLAUDE.md](CLAUDE.md)。
