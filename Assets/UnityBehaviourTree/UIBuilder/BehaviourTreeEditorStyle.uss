@@ -1,0 +1,6 @@
+GridBackground {
+    --grid-background-color: rgb(37, 37, 40);
+    --line-color: rgba(255, 255, 255, 0.05);
+    --thick-line-color: rgba(255, 255, 255, 0.12);
+    --spacing: 18;
+}

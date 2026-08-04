@@ -1,0 +1,165 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-8689570432109111589
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: afb5496e8cd973748a10b3e3ef436ebd, type: 3}
+  m_Name: Repeat
+  m_EditorClassIdentifier: 
+  state: 0
+  started: 0
+  guid: 0e0badaf4cb37bf45bd832b2fc3e85ee
+  position: {x: -559.1815, y: -412.00012}
+  isCollapsed: 0
+  description: "\u91CD\u590D\u6267\u884C\u5B50\u8282\u70B9\uFF0C\u53EF\u6309\u5B50\u8282\u70B9\u7ED3\u679C\u51B3\u5B9A\u662F\u5426\u7EE7\u7EED\u3002"
+  child: {fileID: -2031280501814527356}
+  repeatCount: -1
+  restartOnSuccess: 1
+  restartOnFailure: 0
+--- !u!114 &-5063949880779126688
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1a5134d9de14153468b48928d3e7359a, type: 3}
+  m_Name: Wait
+  m_EditorClassIdentifier: 
+  state: 0
+  started: 0
+  guid: 49f4a54f9cebaad4bb4fa7f1ca5bb2f7
+  position: {x: -114.666725, y: -220.07365}
+  isCollapsed: 0
+  description: "\u7B49\u5F85\u6307\u5B9A\u65F6\u95F4\u540E\u8FD4\u56DE\u6210\u529F\u3002"
+  duration: 1
+--- !u!114 &-4033672064701700827
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df9e411f4095d0a44acd9a25323f5e73, type: 3}
+  m_Name: Log
+  m_EditorClassIdentifier: 
+  state: 0
+  started: 0
+  guid: c3710185f457d2a4b83b65410659acc8
+  position: {x: -114.66669, y: -497.99997}
+  isCollapsed: 0
+  description: "\u5411\u63A7\u5236\u53F0\u8F93\u51FA\u4E00\u6761\u65E5\u5FD7\uFF0C\u5E38\u7528\u4E8E\u8C03\u8BD5\u6811\u7684\u6267\u884C\u987A\u5E8F\u3002"
+  message: 111
+--- !u!114 &-3832210509450352154
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 163c147d123e4a945b688eddc64e3ea5, type: 3}
+  m_Name: RootNode
+  m_EditorClassIdentifier: 
+  state: 0
+  started: 0
+  guid: 43ebb600fcdde78478da36aeb36211c9
+  position: {x: -791.36053, y: -422.9999}
+  isCollapsed: 0
+  description: "\u884C\u4E3A\u6811\u7684\u6839\u8282\u70B9\uFF0C\u6574\u68F5\u6811\u7684\u5165\u53E3\uFF0C\u53EA\u80FD\u6709\u4E00\u4E2A\u5B50\u8282\u70B9\u3002"
+  drawGizmos: 0
+  child: {fileID: -8689570432109111589}
+--- !u!114 &-2031280501814527356
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 61431bba79d7d7843b82bf1de71703f5, type: 3}
+  m_Name: Sequencer
+  m_EditorClassIdentifier: 
+  state: 0
+  started: 0
+  guid: 5f1039d78f316b045a393dcd92eb3eff
+  position: {x: -365.67642, y: -394.33347}
+  isCollapsed: 0
+  description: "\u4F9D\u6B21\u6267\u884C\u6240\u6709\u5B50\u8282\u70B9\uFF0C\u5168\u90E8\u6210\u529F\u624D\u6210\u529F\uFF0C\u4EFB\u4E00\u5931\u8D25\u7ACB\u5373\u5931\u8D25\u3002"
+  children:
+  - {fileID: 2858582620424773659}
+  - {fileID: -5063949880779126688}
+  - {fileID: -4033672064701700827}
+  - {fileID: 5663729480876016535}
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2d285eb63c2cdd74180de7cfceaa96ad, type: 3}
+  m_Name: New Behaviour Tree
+  m_EditorClassIdentifier: 
+  rootNode: {fileID: -3832210509450352154}
+  treeState: 0
+  nodes:
+  - {fileID: -3832210509450352154}
+  - {fileID: -8689570432109111589}
+  - {fileID: -4033672064701700827}
+  - {fileID: 2858582620424773659}
+  - {fileID: -2031280501814527356}
+  - {fileID: 5663729480876016535}
+  - {fileID: -5063949880779126688}
+--- !u!114 &2858582620424773659
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df9e411f4095d0a44acd9a25323f5e73, type: 3}
+  m_Name: Log
+  m_EditorClassIdentifier: 
+  state: 0
+  started: 0
+  guid: 3a2e7d7544d2d9a4793893f8b2784b63
+  position: {x: -114.68681, y: -312.98993}
+  isCollapsed: 0
+  description: "\u5411\u63A7\u5236\u53F0\u8F93\u51FA\u4E00\u6761\u65E5\u5FD7\uFF0C\u5E38\u7528\u4E8E\u8C03\u8BD5\u6811\u7684\u6267\u884C\u987A\u5E8F\u3002"
+  message: 2222
+--- !u!114 &5663729480876016535
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1a5134d9de14153468b48928d3e7359a, type: 3}
+  m_Name: Wait
+  m_EditorClassIdentifier: 
+  state: 0
+  started: 0
+  guid: 1e71336bf92f9d944a7d0ea63f021bbd
+  position: {x: -114.666626, y: -412}
+  isCollapsed: 0
+  description: "\u7B49\u5F85\u6307\u5B9A\u65F6\u95F4\u540E\u8FD4\u56DE\u6210\u529F\u3002"
+  duration: 1
